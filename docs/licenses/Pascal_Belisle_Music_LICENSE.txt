@@ -1,0 +1,23 @@
+Music by Pascal Belisle - https://soundcloud.com/pascalbelisle - www.patreon.com/thetoadz
+
+CREDIT REQUIRED. Keep this credit in the game (Settings > Credits & licenses), in the store
+materials you choose to credit, and in CREDITS_AND_LICENSES.md.
+
+Tracks used:
+- assets/audio/music_gothic_town.ogg      (title screen)  <- Gothicvania Town pack, Music/rpg_village02__loop.ogg
+  https://opengameart.org/content/gothicvania-town
+- assets/audio/music_gothic_cemetery.ogg  (combat)        <- GothicVania Cemetery pack, demo/assets/sounds/sci_fi_platformer04_main_loop.ogg
+  https://opengameart.org/content/gothicvania-cemetery-pack
+
+Music license, as written in the packs' public-license.txt:
+
+Music by Pascal Belisle
+
+www.patreon.com/thetoadz
+www.soundcloud.com/thetoadz
+
+Music License
+You are free to use the music in your projects as long as you give appropriate credit.
+
+Credit line used in the game:
+Music: "Gothicvania Town" and "Gothicvania Cemetery" loops by Pascal Belisle (soundcloud.com/pascalbelisle)

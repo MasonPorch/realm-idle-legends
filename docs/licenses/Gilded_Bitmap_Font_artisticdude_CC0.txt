@@ -1,0 +1,7 @@
+16-bit Gilded Bitmap Font by artisticdude
+https://opengameart.org/content/16-bit-gilded-bitmap-font
+License: CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Used for: the title wordmark ("REALM IDLE" / "LEGENDS"), cut from the font sheet and recoloured
+(assets/sprites/realm/ui/logo_realm.png, logo_legends.png). The font file itself is not shipped.

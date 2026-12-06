@@ -1,0 +1,52 @@
+Pixel art by Luis Zuno (@ansimuz) - https://ansimuz.itch.io/ - https://www.patreon.com/ansimuz
+Used for: the hero, monsters, death effects, arena backdrops and the kill/slash sound effects.
+
+Packs used (OpenGameArt / itch.io):
+- Gothicvania Patreon's Collection         https://opengameart.org/content/gothicvania-patreons-collection   (CC0)
+- GothicVania Cemetery Pack                https://opengameart.org/content/gothicvania-cemetery-pack         (CC0)
+- GothicVania Church Pack                  https://opengameart.org/content/gothicvania-church-pack           (CC0)
+- Gothicvania Swamp                        https://opengameart.org/content/gotthicvania-swamp                (CC0)
+- Gothicvania Town                         https://opengameart.org/content/gothicvania-town                  (CC0)
+- Gothicvania Rocky Pass Environment       https://opengameart.org/content/gothicvania-rocky-pass-environment (CC0)
+- Gothicvania Junk Wasteland Environment   https://opengameart.org/content/gothicvania-junk-wasteland-environment (CC0)
+- Sideview Fantasy Patreon Collection, Caverns, Parallax Forest, Parallax Mountain, Living Tissue Platform (CC0)
+- Living Tissue Background, Fort of Illusion, Magic Cliffs Environment,
+  Phantasy Battle Background: Dungeon Door (author's free license, text B below)
+
+Per-pack details and what each sprite/backdrop is used for: CREDITS_AND_LICENSES.md (docs/ART_CREDITS.md).
+
+---------------------------------------------------------------------------
+A. License text from public-license.txt in the Gothicvania Cemetery, Church, Swamp, Town
+   and Patreon collection zips:
+
+Artwork created by Luis Zuno @ansimuz
+
+License for Everyone.
+
+Public domain and free to use on whatever you want, personal or commercial. Credit is not required but appreciated.
+
+Feeling Grateful?
+You can support my work at https://www.patreon.com/ansimuz
+
+Get more Free Assetslike these at: http://www.pixelgameart.org
+
+---------------------------------------------------------------------------
+B. License text from public-license.txt in the Rocky Pass, Junk Wasteland, Living Tissue
+   Background, Fort of Illusion, Magic Cliffs and Phantasy Battle Background zips:
+
+Artwork created by Luis Zuno (@ansimuz)
+
+LICENSE:
+You may use these assets in personal or commercial projects. You can modify these assets to suit your needs. You can re-distribute the file.
+Credit no required but appreciated it.
+
+Links
+
+Twitter @ansimuz
+Support my work at Patreon https://www.patreon.com/ansimuz
+Buy my stuff https://ansimuz.itch.io/
+Get more Free Assetslike these at: http://www.ansimuz.com
+
+---------------------------------------------------------------------------
+C. CC0 1.0 Universal (OpenGameArt license field for the packs marked CC0):
+https://creativecommons.org/publicdomain/zero/1.0/
