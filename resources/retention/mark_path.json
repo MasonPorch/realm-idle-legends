@@ -1,0 +1,17 @@
+{
+  "_doc": "Legend Mark spend tree. Costs Marks (opportunity cost vs raw DPS). Nodes are interesting alternatives, not mandatory DPS.",
+  "nodes": [
+    {"id": "tap_edge", "name": "Tap Edge", "branch": "Burst", "desc": "+12% tap damage.", "cost": 5, "requires": [], "effects": {"tap_pct": 0.12}},
+    {"id": "crit_lens", "name": "Crit Lens", "branch": "Burst", "desc": "+4% crit chance.", "cost": 8, "requires": ["tap_edge"], "effects": {"crit_chance": 0.04}},
+    {"id": "overcharge", "name": "Overcharge", "branch": "Burst", "desc": "Active skills deal +15% damage.", "cost": 12, "requires": ["crit_lens"], "effects": {"skill_power_pct": 0.15}},
+    {"id": "coin_veins", "name": "Coin Veins", "branch": "Fortune", "desc": "+10% gold from kills.", "cost": 5, "requires": [], "effects": {"gold_pct": 0.10}},
+    {"id": "hoard_sense", "name": "Hoard Sense", "branch": "Fortune", "desc": "+15% offline gold.", "cost": 8, "requires": ["coin_veins"], "effects": {"offline_pct": 0.15}},
+    {"id": "gilded_waste", "name": "Gilded Waste", "branch": "Fortune", "desc": "+8% Essence from salvage and dungeons.", "cost": 12, "requires": ["hoard_sense"], "effects": {"essence_pct": 0.08}},
+    {"id": "iron_spine", "name": "Iron Spine", "branch": "Bulwark", "desc": "+6% Toughness.", "cost": 5, "requires": [], "effects": {"toughness": 0.06}},
+    {"id": "second_wind", "name": "Second Wind", "branch": "Bulwark", "desc": "+10% player max HP in boss fights.", "cost": 8, "requires": ["iron_spine"], "effects": {"boss_hp_pct": 0.10}},
+    {"id": "unyielding", "name": "Unyielding", "branch": "Bulwark", "desc": "Boss hit interval +10% (more time).", "cost": 12, "requires": ["second_wind"], "effects": {"boss_tempo": 0.10}},
+    {"id": "quick_mind", "name": "Quick Mind", "branch": "Flow", "desc": "Skill cooldowns −8%.", "cost": 5, "requires": [], "effects": {"cdr_pct": 0.08}},
+    {"id": "deep_reserve", "name": "Deep Reserve", "branch": "Flow", "desc": "+1 starting Skill Point after Ascension.", "cost": 10, "requires": ["quick_mind"], "effects": {"ascend_sp": 1}},
+    {"id": "legend_echo", "name": "Legend Echo", "branch": "Flow", "desc": "+8% Marks gained on Ascension.", "cost": 15, "requires": ["deep_reserve"], "effects": {"marks_pct": 0.08}}
+  ]
+}

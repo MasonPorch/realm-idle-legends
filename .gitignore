@@ -1,0 +1,44 @@
+# Godot 4
+.godot/
+*.translation
+.import/
+
+# Android / iOS build outputs (keep android/README.md)
+android/.gradle/
+android/build/
+android/src/
+android/build.gradle
+android/settings.gradle
+android/gradle/
+android/gradlew
+android/gradlew.bat
+android/config.gradle
+android/assetPackInstallTime/
+ios/
+*.apk
+*.aab
+*.ipa
+builds/*.apk
+builds/*.aab
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Local / secrets
+*.log
+user://
+*.keystore
+*.jks
+.godot/export_credentials.cfg
+
+# Cloud keys (copy cloud_keys.example.gd)
+scripts/data/cloud_keys.gd
+
+# Music by Pascal Belisle is not redistributed here (see README)
+assets/audio/music_gothic_town.ogg*
+assets/audio/music_gothic_cemetery.ogg*

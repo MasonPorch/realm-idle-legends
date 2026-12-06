@@ -1,0 +1,10 @@
+{
+  "_doc": "Rare fight events. Curiosity spikes — small gem/essence rewards, never mandatory.",
+  "events": [
+    {"id": "wandering_merchant", "name": "Wandering Merchant", "chance": 0.015, "min_stage": 15, "text": "A hooded trader tips a pouch your way.", "reward": {"gems": 8}},
+    {"id": "hidden_shrine", "name": "Hidden Shrine", "chance": 0.012, "min_stage": 20, "text": "A forgotten shrine hums. Essence spills forth.", "reward": {"essence": 15}},
+    {"id": "echo_duel", "name": "Echo Duel", "chance": 0.01, "min_stage": 30, "text": "Your own echo challenges you — and yields.", "reward": {"gems": 12, "gold_mult": 2.0}},
+    {"id": "starfall", "name": "Starfall", "chance": 0.008, "min_stage": 40, "text": "A star falls. The ground glittered for a moment.", "reward": {"gems": 20}},
+    {"id": "lore_cache", "name": "Sealed Cache", "chance": 0.01, "min_stage": 12, "text": "A sealed cache cracks open — a scrap of the old world.", "reward": {"lore": true, "essence": 8}}
+  ]
+}

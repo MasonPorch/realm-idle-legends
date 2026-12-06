@@ -1,0 +1,13 @@
+{
+  "_doc": "Short lore scraps unlocked by milestones. Never walls of text.",
+  "scraps": [
+    {"id": "scrap_01", "title": "Ember Proclamation", "text": "The first knight forged their blade from a dying star's last spark.", "unlock": {"best_stage": 10}},
+    {"id": "scrap_02", "title": "Frost Note", "text": "Archers of the glacier never miss — the cold teaches patience.", "unlock": {"best_stage": 25}},
+    {"id": "scrap_03", "title": "Thorn Gospel", "text": "Where mystics walk, the land itself chooses a side.", "unlock": {"best_stage": 50}},
+    {"id": "scrap_04", "title": "Ascendant Margin", "text": "Legend Marks are not coins. They are promises the realm keeps.", "unlock": {"ascensions": 1}},
+    {"id": "scrap_05", "title": "Warlord Epitaph", "text": "Every fiftieth stage, a warlord remembers your name.", "unlock": {"best_stage": 50}},
+    {"id": "scrap_06", "title": "Dungeon Whisper", "text": "The daily dark resets so that courage can be practiced.", "unlock": {"dungeons_cleared": 1}},
+    {"id": "scrap_07", "title": "Mythwalker Line", "text": "Ten Ascensions carve a path even the stars can see.", "unlock": {"ascensions": 10}},
+    {"id": "scrap_08", "title": "Synergy Margin", "text": "When steel and spell agree, the realm leans in to listen.", "unlock": {"synergies": 1}}
+  ]
+}

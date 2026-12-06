@@ -1,0 +1,50 @@
+{
+  "_doc": "Optional mastery challenges. Skill-based modifiers \u2014 not HP sponges. Rewards: gems + title cosmetics.",
+  "challenges": [
+    {
+      "id": "no_skills",
+      "name": "Silent Blade",
+      "desc": "Clear a boss stage without using active skills.",
+      "modifier": "no_skills",
+      "min_stage": 20,
+      "gem_reward": 15,
+      "title": "title_silent_blade"
+    },
+    {
+      "id": "swift_foes",
+      "name": "Against the Tide",
+      "desc": "Enemies attack 50% faster. Survive and clear a boss.",
+      "modifier": "swift_foes",
+      "min_stage": 30,
+      "gem_reward": 20,
+      "title": "title_tidewalker"
+    },
+    {
+      "id": "glass_cannon",
+      "name": "Glass Cannon",
+      "desc": "You deal +40% damage but take double hits. Clear a boss.",
+      "modifier": "glass_cannon",
+      "min_stage": 40,
+      "gem_reward": 25,
+      "title": "title_glass"
+    },
+    {
+      "id": "tap_only",
+      "name": "Finger of Fate",
+      "desc": "Hero DPS disabled \u2014 clear a stage with taps only.",
+      "modifier": "tap_only",
+      "min_stage": 25,
+      "gem_reward": 20,
+      "title": "title_finger"
+    },
+    {
+      "id": "gold_ascetic",
+      "name": "Ascetic",
+      "desc": "No gold gains this fight. Clear 3 stages on grit alone.",
+      "modifier": "gold_ascetic",
+      "min_stage": 35,
+      "gem_reward": 20,
+      "title": "title_ascetic"
+    }
+  ]
+}

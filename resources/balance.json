@@ -1,0 +1,216 @@
+{
+  "_doc": "Realm Idle Legends 3.0 balance. Shared by scripts/data/Balance.gd (game) and tools/economy_sim.py (simulator). Edit here, re-run the sim, then run the Godot test suite (it checks game formulas against tests/balance_golden.json).",
+  "version": 1,
+  "kills_per_stage": 6,
+  "boss_every": 10,
+  "warlord_every": 50,
+  "enemy": {
+    "hp_base": 18.0,
+    "hp_segments": [
+      [
+        0,
+        60,
+        1.18
+      ],
+      [
+        60,
+        200,
+        1.16
+      ],
+      [
+        200,
+        600,
+        1.13
+      ],
+      [
+        600,
+        1500,
+        1.09
+      ],
+      [
+        1500,
+        5000,
+        1.06
+      ],
+      [
+        5000,
+        1000000000,
+        1.03
+      ]
+    ],
+    "boss_hp_mult": 7.0,
+    "warlord_hp_mult": 11.0,
+    "max_ln_hp": 690.0
+  },
+  "gold": {
+    "per_kill_ratio": 0.1,
+    "ratio_decay_per_stage": 0.0002,
+    "ratio_floor": 0.08,
+    "boss_gold_mult": 5.0,
+    "warlord_gold_mult": 9.0,
+    "early_bonus_until": 20,
+    "early_bonus_max": 0.25
+  },
+  "combat": {
+    "respawn_seconds": 0.35,
+    "boss_window_seconds": 30.0,
+    "tap_dps_fraction": 0.3,
+    "tap_min_damage": 2.0,
+    "base_crit_chance": 0.05,
+    "crit_mult": 3.0,
+    "toughness_cap": 0.6
+  },
+  "heroes": {
+    "level_cost_growth": 1.075,
+    "milestone_every": 25,
+    "milestone_mult": 2.0,
+    "unlock_cost_kills": 18.0,
+    "base_dps_hp_seconds": 30.0,
+    "first_hero_cost": 10.0,
+    "first_hero_dps": 2.0,
+    "role_synergy_per_role": 0.05,
+    "roster_unlock_stages": [
+      1,
+      4,
+      10,
+      18,
+      28,
+      40,
+      55,
+      72,
+      92,
+      115,
+      140,
+      170,
+      205,
+      245,
+      290,
+      345,
+      410,
+      490,
+      590,
+      710,
+      760,
+      820,
+      880,
+      940,
+      975,
+      1005,
+      1035,
+      1065,
+      1095,
+      1125,
+      1155,
+      1185,
+      1215,
+      1245,
+      1275,
+      1300,
+      1325,
+      1350,
+      1375,
+      1400,
+      1425,
+      1450,
+      1475,
+      1500
+    ],
+    "min_cost_step": 5.0,
+    "min_dps_step": 2.5,
+    "milestone_mult_late": 3.0,
+    "milestone_late_from": 100
+  },
+  "ascension": {
+    "min_stage": 60,
+    "mark_coef": 0.3,
+    "mark_exp": 0.15,
+    "mark_bonus": 0.1
+  },
+  "offline": {
+    "efficiency": 0.4,
+    "cap_hours": 8.0,
+    "min_seconds": 60,
+    "kill_time_floor": 3.0
+  },
+  "skill_points": {
+    "every_best_stages": 10,
+    "start": 1
+  },
+  "gear": {
+    "rarity_mult": {
+      "common": 1.0,
+      "uncommon": 1.6,
+      "rare": 2.6,
+      "epic": 4.2,
+      "legendary": 7.0,
+      "mythic": 12.0
+    },
+    "rarity_max_level": {
+      "common": 10,
+      "uncommon": 15,
+      "rare": 20,
+      "epic": 30,
+      "legendary": 40,
+      "mythic": 50
+    },
+    "rarity_chance": {
+      "common": 0.5,
+      "uncommon": 0.28,
+      "rare": 0.14,
+      "epic": 0.06,
+      "legendary": 0.018,
+      "mythic": 0.002
+    },
+    "slot_stat": {
+      "weapon": "dps_pct",
+      "armor": "toughness",
+      "helmet": "toughness",
+      "boots": "tap_pct",
+      "ring": "crit_chance",
+      "amulet": "gold_pct",
+      "gloves": "tap_pct",
+      "cloak": "offline_pct"
+    },
+    "stat_base": {
+      "dps_pct": 0.1,
+      "toughness": 0.012,
+      "tap_pct": 0.12,
+      "crit_chance": 0.006,
+      "gold_pct": 0.08,
+      "offline_pct": 0.1
+    },
+    "level_step": 0.12,
+    "essence_cost_base": 4.0,
+    "essence_cost_growth": 1.16,
+    "salvage_base": 3.0,
+    "boss_drop_first_clear": 1.0,
+    "boss_drop_repeat": 0.25
+  },
+  "summon": {
+    "gem_cost": 100
+  },
+  "gems": {
+    "first_boss_clear": 5,
+    "warlord_first_clear": 25,
+    "time_warp_cost": 60,
+    "time_warp_hours": 2.0
+  },
+  "ads": {
+    "offline_multiplier": 2.0,
+    "boost_minutes": 30,
+    "boost_mult": 2.0,
+    "boost_max_minutes": 120,
+    "boost_daily_cap": 6,
+    "gem_ad_reward": 15,
+    "gem_ad_daily_cap": 3,
+    "offline_ad_min_seconds": 300
+  },
+  "dungeon": {
+    "free_runs_per_day": 1,
+    "rooms": 8,
+    "hp_mult": 3.0,
+    "gold_mult": 4.0,
+    "essence_base": 20,
+    "gem_reward": 15
+  }
+}

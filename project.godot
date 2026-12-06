@@ -1,0 +1,66 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[android]
+
+plugins/enabled=PackedStringArray()
+
+[application]
+
+config/name="Realm Idle Legends"
+config/description="Idle RPG: tap and idle combat across 25 biomes, 36 heroes, gear sets, skills, Tower, Boss Rush, expeditions, Ascension and Transcendence. Offline single-player."
+config/version="4.1.0"
+run/main_scene="res://scenes/Main.tscn"
+config/quit_on_go_back=false
+config/features=PackedStringArray("4.5", "Mobile")
+config/icon="res://assets/icons/icon_192.png"
+
+[autoload]
+
+Settings="*res://scripts/autoload/Settings.gd"
+Analytics="*res://scripts/autoload/Analytics.gd"
+GameState="*res://scripts/autoload/GameState.gd"
+SaveManager="*res://scripts/autoload/SaveManager.gd"
+AudioManager="*res://scripts/autoload/AudioManager.gd"
+AdService="*res://scripts/autoload/AdService.gd"
+IAPService="*res://scripts/autoload/IAPService.gd"
+AuthService="*res://scripts/autoload/AuthService.gd"
+
+[debug]
+
+gdscript/warnings/treat_warnings_as_errors=false
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/size/window_width_override=405
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep_width"
+window/handheld/orientation=1
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/GodotGooglePlayBilling/plugin.cfg")
+
+[input]
+
+tap_boost={
+"deadzone": 0.5,
+"events": [Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":0,"position":Vector2(0, 0),"global_position":Vector2(0, 0),"factor":0.0,"button_index":1,"canceled":false,"pressed":false,"double_click":false,"script":null)
+]
+}
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true

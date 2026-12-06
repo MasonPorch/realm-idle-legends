@@ -1,0 +1,9 @@
+{
+  "_doc": "Named gear synergies. Discovered when equipped set matches. Cosmetics/titles only + tiny soft bonus.",
+  "synergies": [
+    {"id": "syn_raider", "name": "Raider's Pact", "desc": "Weapon + Boots both Rare+: +5% tap damage.", "need": {"weapon": "rare", "boots": "rare"}, "effects": {"tap_pct": 0.05}, "title": "title_raider"},
+    {"id": "syn_bulwark", "name": "Bulwark Bond", "desc": "Armor + Helmet both Rare+: +4% Toughness.", "need": {"armor": "rare", "helmet": "rare"}, "effects": {"toughness": 0.04}, "title": "title_bulwark"},
+    {"id": "syn_fortune", "name": "Fortune Circle", "desc": "Ring + Amulet both Rare+: +6% gold.", "need": {"ring": "rare", "amulet": "rare"}, "effects": {"gold_pct": 0.06}, "title": "title_fortune"},
+    {"id": "syn_legend", "name": "Legend Lattice", "desc": "Any 3 Legendary+ pieces: +5% hero DPS.", "need_count": {"rarity": "legendary", "count": 3}, "effects": {"dps_pct": 0.05}, "title": "title_lattice"}
+  ]
+}

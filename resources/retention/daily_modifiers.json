@@ -1,0 +1,12 @@
+{
+  "_doc": "Optional daily fight modifiers. Opt-in bonus — never a gate. Rotates by day index.",
+  "modifiers": [
+    {"id": "golden_hour", "name": "Golden Hour", "desc": "+25% gold from kills today while active.", "effects": {"gold_pct": 0.25}},
+    {"id": "keen_blades", "name": "Keen Blades", "desc": "+15% crit chance while active.", "effects": {"crit_chance": 0.15}},
+    {"id": "iron_day", "name": "Iron Day", "desc": "+10% Toughness while active.", "effects": {"toughness": 0.10}},
+    {"id": "swift_cast", "name": "Swift Cast", "desc": "Skill cooldowns −15% while active.", "effects": {"cdr_pct": 0.15}},
+    {"id": "tap_tempo", "name": "Tap Tempo", "desc": "+20% tap damage while active.", "effects": {"tap_pct": 0.20}},
+    {"id": "essence_tide", "name": "Essence Tide", "desc": "+25% Essence from salvage/dungeon while active.", "effects": {"essence_pct": 0.25}},
+    {"id": "calm_seas", "name": "Calm Seas", "desc": "Bosses hit 10% slower while active.", "effects": {"boss_tempo": 0.10}}
+  ]
+}
